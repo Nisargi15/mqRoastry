@@ -29,7 +29,7 @@ class SizeSelectionScreen extends StatelessWidget {
         MaterialPageRoute(builder: (context) => const CoffeeOrderScreen()),
       );
     }
-    // No need for else if (item.label == 'Order') as it's the current screen
+   
   }
 
   static const List<BottomNavigationBarItem> bottomNavigationBarItems = [

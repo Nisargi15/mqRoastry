@@ -34,7 +34,7 @@ class _CoffeeOrderScreenState extends State<CoffeeOrderScreen> {
         context,
         MaterialPageRoute(builder: (context) => const UserPage()),
       );
-    } // No need for else if (item.label == 'Order') as it's the current screen
+    } 
   }
 
   static const List<BottomNavigationBarItem> bottomNavigationBarItems = [

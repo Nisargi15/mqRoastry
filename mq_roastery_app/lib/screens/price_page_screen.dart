@@ -102,7 +102,7 @@ class _PricePageState extends State<PricePage> {
             onPressed: payNow,
             child: const Text('Pay Now'),
           ),
-           ElevatedButton( // New Cancel Order button
+           ElevatedButton( 
             onPressed: cancelOrder,
             child: const Text('Cancel Order'),
           ),

@@ -57,7 +57,7 @@ class OrderProvider with ChangeNotifier {
     SharedPreferences prefs = await SharedPreferences.getInstance();
     _nextOrderNumber = prefs.getInt('nextOrderNumber') ?? 1;
   }
-
+ 
   Future<void> _saveNextOrderNumber() async {
     SharedPreferences prefs = await SharedPreferences.getInstance();
     await prefs.setInt('nextOrderNumber', _nextOrderNumber);

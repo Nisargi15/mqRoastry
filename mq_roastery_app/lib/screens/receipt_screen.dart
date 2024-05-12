@@ -98,7 +98,7 @@ class _ReceiptPageState extends State<ReceiptPage> {
               Text(
                   'Time Paid: ${DateFormat('yyyy-MM-dd HH:mm:ss').format(widget.order.timestamp)}'),
               const SizedBox(height: 20),
-              ElevatedButton(
+              ElevatedButton( 
                 onPressed: () {
                   Navigator.pushAndRemoveUntil(
                     context,

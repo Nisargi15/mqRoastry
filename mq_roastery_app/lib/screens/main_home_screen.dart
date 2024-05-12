@@ -13,7 +13,7 @@ class MainHomeScreen extends StatelessWidget {
     if (item.label == 'Home') { 
       // No navigation needed as this is the current screen
     } else if (item.label == 'Deals') {
-      // Add navigation for your Deals screen here
+     
     } else if (item.label == 'User') {
       Navigator.push(
         context,
@@ -113,7 +113,7 @@ class MainHomeScreen extends StatelessWidget {
   }
 
   // Find Us Button
- Widget _buildFindUsButton(BuildContext context) { // Pass context here
+ Widget _buildFindUsButton(BuildContext context) { 
   return Padding(
     padding: const EdgeInsets.all(16.0),
     child: ElevatedButton(
@@ -131,7 +131,7 @@ class MainHomeScreen extends StatelessWidget {
       context: context,
       builder: (BuildContext context) {
         return Dialog(
-          child: Image.asset('assets/mq-campus-map.png'), // Replace with your actual image path
+          child: Image.asset('assets/mq-campus-map.png'), 
         );
       },
     );

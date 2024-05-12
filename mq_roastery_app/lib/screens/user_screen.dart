@@ -8,9 +8,7 @@ import 'coffee_order_screen.dart';
 import"package:mq_roastery_app/theme_provider.dart";
 
 class UserPage extends StatefulWidget {
-  // Remove the order argument from the constructor
-  const UserPage({Key? key}) : super(key: key); // No positional argument
-
+  const UserPage({Key? key}) : super(key: key); 
   @override
   _UserPageState createState() => _UserPageState();
 }
@@ -36,7 +34,7 @@ class _UserPageState extends State<UserPage> {
           MaterialPageRoute(builder: (context) => const MainHomeScreen()),
         );
       } else if (item.label == 'Deals') {
-        // Add navigation for your Deals screen here
+       
       } else if (item.label == 'Order') {
         Navigator.pushReplacement(
           context,
@@ -92,7 +90,7 @@ class _UserPageState extends State<UserPage> {
     return ElevatedButton(
       onPressed: () {
         if (label == 'Personal Details') {
-          // TODO: Implement navigation for Personal Details
+        // Implement navigation for Personal Details
         }
       },
       style: ElevatedButton.styleFrom(

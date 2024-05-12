@@ -29,7 +29,7 @@ class _FriesOrderScreenState extends State<FriesOrderScreen> {
        MaterialPageRoute(builder: (context) => MainHomeScreen()),
      );
    } else if (item.label == 'Deals') {
-     // Add navigation for your Deals screen here
+     
    } else if (item.label == 'User') {
      Navigator.push(
        context,
@@ -119,9 +119,8 @@ class _FriesOrderScreenState extends State<FriesOrderScreen> {
       BuildContext context, String imagePath, String name, double price) {
     return GestureDetector(
       onTap: () {
-        _addItemToOrder(OrderItem(name: name, price: price)); // Add to selected items
-
-        // You might want to navigate to the SizeSelectionScreen here if needed
+        _addItemToOrder(OrderItem(name: name, price: price)); 
+       
         Navigator.push(
           context,
           MaterialPageRoute(builder: (context) => const SizeSelectionScreen()),

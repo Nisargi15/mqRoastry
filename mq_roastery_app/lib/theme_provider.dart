@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import "package:mq_roastery_app/themes.dart";
-import 'package:mq_roastery_app/app.dart'; // Import app.dart to access navigatorKey
-
+import 'package:mq_roastery_app/app.dart'; 
 class ThemeProvider with ChangeNotifier {
   ThemeMode _themeMode = ThemeMode.system; // Default to system theme
 
